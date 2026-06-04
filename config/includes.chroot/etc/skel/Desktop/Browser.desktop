@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Browser
+Comment=Launch the minimal browser
+Exec=python3 /usr/local/share/dummyos/browser.py
+Icon=web-browser
+Terminal=false
+Type=Application

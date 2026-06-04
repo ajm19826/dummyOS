@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Wipe This OS
+Comment=Launch the secure wipe utility
+Exec=python3 /usr/local/share/dummyos/wipe_tool.py
+Icon=security-high
+Terminal=false
+Type=Application

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=3DEG
+Comment=Open the GPU sandbox
+Exec=python3 /usr/local/share/dummyos/three_deg.py
+Icon=applications-games
+Terminal=false
+Type=Application

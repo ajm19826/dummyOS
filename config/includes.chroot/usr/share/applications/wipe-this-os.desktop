@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Wipe This OS
+Comment=Securely erase selected disks and prepare for reinstall
+Exec=python3 /usr/local/share/dummyos/wipe_tool.py
+Icon=security-high
+Terminal=false
+Type=Application
+Categories=Utility;System;

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Settings
+Comment=Open system settings
+Exec=python3 /usr/local/share/dummyos/settings_app.py
+Icon=preferences-system
+Terminal=false
+Type=Application

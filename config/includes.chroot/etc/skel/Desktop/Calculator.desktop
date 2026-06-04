@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Calculator
+Comment=Launch the basic calculator
+Exec=python3 /usr/local/share/dummyos/calculator.py
+Icon=accessories-calculator
+Terminal=false
+Type=Application

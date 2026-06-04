@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Testers
+Comment=Hardware diagnostics and stress test suite
+Exec=python3 /usr/local/share/dummyos/testers_app.py
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application
+Categories=Utility;System;

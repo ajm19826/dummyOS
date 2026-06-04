@@ -1,0 +1,8 @@
+# Live image build artifacts
+live-image*
+binary.hybrid.iso
+config/auto
+config/package-lists/*.deb
+config/includes.chroot/usr/local/share/dummyos/__pycache__
+*.log
+*.pyc

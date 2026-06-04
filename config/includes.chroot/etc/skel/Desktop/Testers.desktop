@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Testers
+Comment=Launch the hardware diagnostics suite
+Exec=python3 /usr/local/share/dummyos/testers_app.py
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application

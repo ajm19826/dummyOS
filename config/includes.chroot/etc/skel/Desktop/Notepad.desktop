@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Notepad
+Comment=Launch the simple text editor
+Exec=python3 /usr/local/share/dummyos/notepad.py
+Icon=accessories-text-editor
+Terminal=false
+Type=Application

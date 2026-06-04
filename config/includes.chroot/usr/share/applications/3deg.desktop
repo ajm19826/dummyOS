@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=3DEG
+Comment=GPU sandbox and rendering stress test
+Exec=python3 /usr/local/share/dummyos/three_deg.py
+Icon=applications-games
+Terminal=false
+Type=Application
+Categories=Game;Utility;

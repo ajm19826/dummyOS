@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Shell
+Comment=Open a terminal shell
+Exec=gnome-terminal
+Icon=utilities-terminal
+Terminal=false
+Type=Application

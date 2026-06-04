@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=DummyOS Watermark
+Exec=python3 /usr/local/bin/dummyos-watermark
+X-GNOME-Autostart-enabled=true
+Comment=Display the persistent dummyOS watermark overlay
